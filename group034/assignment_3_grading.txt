@@ -1,0 +1,98 @@
+Assignment 2 Grading:
+---------------------
+Student Group "group034" (Rylee Ngo & Hoang Tung Do)
+Grade: 92/100, 92%
+
+Python test results:
+------------------------
+
+Results for controller_test.py:
+
+test_create_post (tests.controller_test.ControllerTest) ... ok
+test_create_search_blog (tests.controller_test.ControllerTest) ... ok
+test_delete_blog (tests.controller_test.ControllerTest) ... ok
+test_delete_post (tests.controller_test.ControllerTest) ... ok
+test_list_blogs (tests.controller_test.ControllerTest) ... ok
+test_list_posts (tests.controller_test.ControllerTest) ... ok
+test_login_logout (tests.controller_test.ControllerTest) ... ok
+test_retrieve_blogs (tests.controller_test.ControllerTest) ... ok
+test_retrieve_posts (tests.controller_test.ControllerTest) ... ok
+test_set_get_current_blog (tests.controller_test.ControllerTest) ... ok
+test_update_blog (tests.controller_test.ControllerTest) ... ok
+test_update_post (tests.controller_test.ControllerTest) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+Results for blog_test.py:
+
+test_create_get_post (tests.blog_test.BlogTest) ... ok
+test_delete_post (tests.blog_test.BlogTest) ... ok
+test_equality (tests.blog_test.BlogTest) ... ok
+test_list_posts (tests.blog_test.BlogTest) ... ok
+test_search_post (tests.blog_test.BlogTest) ... ok
+test_str_and_repr (tests.blog_test.BlogTest) ... ok
+test_update_post (tests.blog_test.BlogTest) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+
+Results for post_test.py:
+
+test_equality (tests.post_test.PostTest) ... ok
+test_str_and_repr (tests.post_test.PostTest) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+
+
+Summary:
+Passed tests: 21
+Failed tests: 0
+
+Unit tests: 11/15, a few aspects of post testing missed here (e.g. timestamps, post id incrementation, or meticulous equality checking). 
+Controller tests: 60/60 points.
+
+Version Control (git log):
+--------------------------
+51b26e2	Tung Do	Fri Nov 7 20:33:37 2025 -0800	Final code cleanup
+8b8bba7	Tung Do	Fri Nov 7 20:26:01 2025 -0800	Finish blog test cases
+e7940cb	Tung Do	Fri Nov 7 20:09:42 2025 -0800	Add some blog test cases
+02028f5	Tung Do	Fri Nov 7 19:29:25 2025 -0800	Fix blog and test blog eq, str and repr
+bbc6e78	Rylee Ngo	Fri Nov 7 18:57:21 2025 -0800	added comments
+947ef9f	Rylee Ngo	Fri Nov 7 17:02:20 2025 -0800	fixed list posts
+bcb9ae5	Rylee Ngo	Fri Nov 7 16:13:24 2025 -0800	fixed eq in post.py
+43ad08e	Rylee Ngo	Fri Nov 7 13:39:55 2025 -0800	fixed some methods i frogr the name
+c016888	Rylee Ngo	Fri Nov 7 13:10:35 2025 -0800	committ
+60c4789	Rylee Ngo	Fri Nov 7 13:08:52 2025 -0800	help me
+54e3774	Rylee Ngo	Fri Nov 7 13:08:33 2025 -0800	fahga
+6b075d3	Tung Do	Fri Nov 7 13:05:09 2025 -0800	Fix up until set/get current blog
+fbdfaac	Tung Do	Fri Nov 7 12:37:54 2025 -0800	Fix blog creation
+6d8e04d	Rylee Ngo	Fri Nov 7 02:07:53 2025 -0800	add post related codes to controller and TRIED to debug but failed hahahaha
+3c21775	Rylee Ngo	Fri Nov 7 02:44:59 2025 +0000	Delete Seng265.pub
+94df2b8	Rylee Ngo	Fri Nov 7 02:44:52 2025 +0000	Delete Seng265
+ab94e70	Rylee Ngo	Thu Nov 6 18:31:33 2025 -0800	fixed typo
+2e64663	Tung Do	Thu Nov 6 16:19:23 2025 -0800	Implement current blog set/unset
+276c3a3	Tung Do	Thu Nov 6 16:07:20 2025 -0800	Add blog deletion and listing
+487446b	Tung Do	Thu Nov 6 15:54:59 2025 -0800	Implement blog retrieval and update
+9e0fab8	Tung Do	Thu Nov 6 15:23:26 2025 -0800	Implement blog creation and search
+73550a2	Tung Do	Thu Nov 6 15:04:21 2025 -0800	Implement login and logout
+95a63d8	Rylee Ngo	Thu Nov 6 14:41:03 2025 -0800	theres errors
+0e27495	Rylee Ngo	Wed Nov 5 21:19:30 2025 -0800	hi tung
+44671d9	Rylee Ngo	Wed Nov 5 12:44:42 2025 -0800	blog and post changes
+7923d72	Tung Do	Mon Nov 3 17:25:37 2025 -0800	Add placeholder classes and .gitignore
+228f756	Rylee Ngo	Mon Nov 3 17:22:01 2025 -0800	added id file
+44173dd	Tung Do	Wed Oct 29 14:37:10 2025 -0700	added id file
+959d076	Roberto Bittencourt	Tue Oct 21 14:14:13 2025 -0700	Added controller tests and configuration files
+c025491	Roberto Bittencourt	Tue Oct 21 21:08:52 2025 +0000	Initial commit
+
+Solid commit log, showing collaborative progress. 5/5 points.
+
+Modularization: 10/10 points.
+Documentation: 6/10, substantial portions of the code are without documentation.

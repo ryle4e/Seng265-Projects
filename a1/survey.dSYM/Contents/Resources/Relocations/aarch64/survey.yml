@@ -1,0 +1,18 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/ngophuonglinh/Seng265/a1/survey'
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100003178, symSize: 0x918 }
+  - { offsetInCU: 0x4D, offset: 0x4D, size: 0x8, addend: 0x0, symName: _questions, symObjAddr: 0x1E3C, symBinAddr: 0x100008004, symSize: 0x0 }
+  - { offsetInCU: 0x75, offset: 0x75, size: 0x8, addend: 0x0, symName: _options, symObjAddr: 0x6C60, symBinAddr: 0x10000CE28, symSize: 0x0 }
+  - { offsetInCU: 0x8A, offset: 0x8A, size: 0x8, addend: 0x0, symName: _num_ques, symObjAddr: 0x1E38, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offsetInCU: 0xA6, offset: 0xA6, size: 0x8, addend: 0x0, symName: _num_opt, symObjAddr: 0x6C5C, symBinAddr: 0x10000CE24, symSize: 0x0 }
+  - { offsetInCU: 0xBB, offset: 0xBB, size: 0x8, addend: 0x0, symName: _count, symObjAddr: 0xBA80, symBinAddr: 0x100011C48, symSize: 0x0 }
+  - { offsetInCU: 0xE9, offset: 0xE9, size: 0x8, addend: 0x0, symName: _sum, symObjAddr: 0xC700, symBinAddr: 0x1000128C8, symSize: 0x0 }
+  - { offsetInCU: 0x111, offset: 0x111, size: 0x8, addend: 0x0, symName: _respondents, symObjAddr: 0xC7A0, symBinAddr: 0x100012968, symSize: 0x0 }
+  - { offsetInCU: 0x11A, offset: 0x11A, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100003178, symSize: 0x918 }
+  - { offsetInCU: 0x24A, offset: 0x24A, size: 0x8, addend: 0x0, symName: _trim_token, symObjAddr: 0x918, symBinAddr: 0x100003A90, symSize: 0x150 }
+  - { offsetInCU: 0x280, offset: 0x280, size: 0x8, addend: 0x0, symName: _skip_lines, symObjAddr: 0xA68, symBinAddr: 0x100003BE0, symSize: 0xA4 }
+  - { offsetInCU: 0x2B6, offset: 0x2B6, size: 0x8, addend: 0x0, symName: _answer_index, symObjAddr: 0xB0C, symBinAddr: 0x100003C84, symSize: 0xA0 }
+  - { offsetInCU: 0x2FA, offset: 0x2FA, size: 0x8, addend: 0x0, symName: _trim_line, symObjAddr: 0xBAC, symBinAddr: 0x100003D24, symSize: 0xC8 }
+...
